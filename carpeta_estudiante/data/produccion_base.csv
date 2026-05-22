@@ -1,0 +1,9 @@
+id,fecha,producto,cantidad,unidad,responsable
+P001,2026-05-10,Tomate Chonto,120,Kg,Carlos Mendoza
+P002,2026-05-11,Papa Pastusa,340,Kg,Ana Gomez
+P003,2026-05-12,Cebolla Cabezona,15,Kg,Luis Martinez
+P004,2026-05-12,Zanahoria,85,Kg,Carlos Mendoza
+P005,2026-05-13,Zanahoria,95,Kg,Ana Gomez
+P006,2026-05-13,Tomate Chonto,0,Kg,Luis Martinez
+P007,2026-05-14,Papa Pastusa,200,Kg,Carlos Mendoza
+P008,2026-05-15,Cebolla Cabezona,90,Kg,Ana Gomez

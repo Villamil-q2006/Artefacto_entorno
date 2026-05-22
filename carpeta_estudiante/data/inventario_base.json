@@ -1,0 +1,23 @@
+[
+  {
+    "codigo_item": "INV001",
+    "nombre": "Fertilizante Orgánico NPK",
+    "categoria": "Insumos",
+    "stock": 50,
+    "unidad": "Bultos"
+  },
+  {
+    "codigo_item": "INV002",
+    "nombre": "Semillas de Tomate Certificadas",
+    "categoria": "Semillas",
+    "stock": 45,
+    "unidad": "Paquetes x100g"
+  },
+  {
+    "codigo_item": "INV003",
+    "nombre": "Manguera de Goteo 16mm",
+    "categoria": "Riego",
+    "stock": 12,
+    "unidad": "Rollos x100m"
+  }
+]
